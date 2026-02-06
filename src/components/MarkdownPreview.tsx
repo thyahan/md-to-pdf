@@ -1,13 +1,16 @@
+import { useEffect } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeHighlight from "rehype-highlight";
 import type { Components } from "react-markdown";
 import { MermaidBlock } from "./MermaidBlock";
-import "highlight.js/styles/github.css";
+import hljsLightUrl from "highlight.js/styles/github.css?url";
+import hljsDarkUrl from "highlight.js/styles/github-dark.css?url";
 import "./MarkdownPreview.css";
 
 interface MarkdownPreviewProps {
   markdown: string;
+  codeStyle: "light" | "dark";
 }
 
 const components: Components = {
@@ -28,7 +31,21 @@ const components: Components = {
   },
 };
 
-export function MarkdownPreview({ markdown }: MarkdownPreviewProps) {
+const HLJS_LINK_ID = "hljs-theme";
+
+export function MarkdownPreview({ markdown, codeStyle }: MarkdownPreviewProps) {
+  useEffect(() => {
+    const href = codeStyle === "dark" ? hljsDarkUrl : hljsLightUrl;
+    let link = document.getElementById(HLJS_LINK_ID) as HTMLLinkElement | null;
+    if (!link) {
+      link = document.createElement("link");
+      link.id = HLJS_LINK_ID;
+      link.rel = "stylesheet";
+      document.head.appendChild(link);
+    }
+    link.href = href;
+  }, [codeStyle]);
+
   return (
     <div className="markdown-preview">
       <ReactMarkdown

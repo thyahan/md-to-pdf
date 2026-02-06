@@ -6,16 +6,17 @@ import "./MarkdownEditor.css";
 interface MarkdownEditorProps {
   value: string;
   onChange: (value: string) => void;
+  editorTheme: "light" | "dark";
 }
 
-export function MarkdownEditor({ value, onChange }: MarkdownEditorProps) {
+export function MarkdownEditor({ value, onChange, editorTheme }: MarkdownEditorProps) {
   return (
     <div className="markdown-editor">
       <CodeMirror
         value={value}
         onChange={onChange}
         height="100%"
-        theme="dark"
+        theme={editorTheme}
         extensions={[
           markdown({ base: markdownLanguage, codeLanguages: languages }),
         ]}

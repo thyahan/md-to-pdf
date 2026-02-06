@@ -29,6 +29,22 @@
     font-size: 11pt !important;
   }
 
+  /* Force white theme for PDF */
+  .app {
+    --color-bg: #ffffff !important;
+    --color-surface: #f8f9fa !important;
+    --color-border: #e1e4e8 !important;
+    --color-text: #24292e !important;
+    --color-text-secondary: #586069 !important;
+    --color-accent: #0366d6 !important;
+    --color-code-bg: #f6f8fa !important;
+    --color-code-border: #e1e4e8 !important;
+    --color-blockquote-border: #0366d6 !important;
+    --color-blockquote-bg: #f1f8ff !important;
+    --color-table-stripe: #f6f8fa !important;
+    --color-table-border: #dfe2e5 !important;
+  }
+
   /* Preserve colors */
   * {
     print-color-adjust: exact !important;

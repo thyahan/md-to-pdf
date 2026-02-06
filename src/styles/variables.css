@@ -41,3 +41,174 @@
   --radius-md: 6px;
   --radius-lg: 8px;
 }
+
+/* Dracula */
+[data-theme="dracula"] {
+  --color-bg: #282a36;
+  --color-surface: #1e1f29;
+  --color-border: #44475a;
+  --color-text: #f8f8f2;
+  --color-text-secondary: #6272a4;
+  --color-accent: #bd93f9;
+  --color-accent-hover: #a06cd5;
+  --color-editor-bg: #282a36;
+  --color-editor-text: #f8f8f2;
+  --color-code-bg: #44475a;
+  --color-code-border: #6272a4;
+  --color-blockquote-border: #bd93f9;
+  --color-blockquote-bg: #343746;
+  --color-table-stripe: #2e303e;
+  --color-table-border: #44475a;
+}
+
+/* Solarized Light */
+[data-theme="solarized-light"] {
+  --color-bg: #fdf6e3;
+  --color-surface: #eee8d5;
+  --color-border: #d3cbb7;
+  --color-text: #657b83;
+  --color-text-secondary: #93a1a1;
+  --color-accent: #268bd2;
+  --color-accent-hover: #1a6da0;
+  --color-editor-bg: #fdf6e3;
+  --color-editor-text: #657b83;
+  --color-code-bg: #eee8d5;
+  --color-code-border: #d3cbb7;
+  --color-blockquote-border: #268bd2;
+  --color-blockquote-bg: #f5efdc;
+  --color-table-stripe: #eee8d5;
+  --color-table-border: #d3cbb7;
+}
+
+/* Nord */
+[data-theme="nord"] {
+  --color-bg: #2e3440;
+  --color-surface: #272c36;
+  --color-border: #3b4252;
+  --color-text: #d8dee9;
+  --color-text-secondary: #7b88a1;
+  --color-accent: #88c0d0;
+  --color-accent-hover: #6ba8b8;
+  --color-editor-bg: #2e3440;
+  --color-editor-text: #d8dee9;
+  --color-code-bg: #3b4252;
+  --color-code-border: #434c5e;
+  --color-blockquote-border: #88c0d0;
+  --color-blockquote-bg: #353b48;
+  --color-table-stripe: #333947;
+  --color-table-border: #3b4252;
+}
+
+/* Tokyo Night */
+[data-theme="tokyo-night"] {
+  --color-bg: #1a1b26;
+  --color-surface: #16161e;
+  --color-border: #292e42;
+  --color-text: #c0caf5;
+  --color-text-secondary: #565f89;
+  --color-accent: #7aa2f7;
+  --color-accent-hover: #5d8af0;
+  --color-editor-bg: #1a1b26;
+  --color-editor-text: #c0caf5;
+  --color-code-bg: #292e42;
+  --color-code-border: #3b4261;
+  --color-blockquote-border: #7aa2f7;
+  --color-blockquote-bg: #1f2030;
+  --color-table-stripe: #1e1f2e;
+  --color-table-border: #292e42;
+}
+
+/* Monokai */
+[data-theme="monokai"] {
+  --color-bg: #272822;
+  --color-surface: #1e1f1c;
+  --color-border: #3e3d32;
+  --color-text: #f8f8f2;
+  --color-text-secondary: #75715e;
+  --color-accent: #a6e22e;
+  --color-accent-hover: #8bbf20;
+  --color-editor-bg: #272822;
+  --color-editor-text: #f8f8f2;
+  --color-code-bg: #3e3d32;
+  --color-code-border: #4e4d42;
+  --color-blockquote-border: #a6e22e;
+  --color-blockquote-bg: #2d2e27;
+  --color-table-stripe: #2d2e27;
+  --color-table-border: #3e3d32;
+}
+
+/* One Dark */
+[data-theme="one-dark"] {
+  --color-bg: #282c34;
+  --color-surface: #21252b;
+  --color-border: #3e4451;
+  --color-text: #abb2bf;
+  --color-text-secondary: #636d83;
+  --color-accent: #61afef;
+  --color-accent-hover: #4d99d8;
+  --color-editor-bg: #282c34;
+  --color-editor-text: #abb2bf;
+  --color-code-bg: #2c313a;
+  --color-code-border: #3e4451;
+  --color-blockquote-border: #61afef;
+  --color-blockquote-bg: #2c313c;
+  --color-table-stripe: #2c313a;
+  --color-table-border: #3e4451;
+}
+
+/* Gruvbox Dark */
+[data-theme="gruvbox-dark"] {
+  --color-bg: #282828;
+  --color-surface: #1d2021;
+  --color-border: #3c3836;
+  --color-text: #ebdbb2;
+  --color-text-secondary: #928374;
+  --color-accent: #fe8019;
+  --color-accent-hover: #d65d0e;
+  --color-editor-bg: #282828;
+  --color-editor-text: #ebdbb2;
+  --color-code-bg: #3c3836;
+  --color-code-border: #504945;
+  --color-blockquote-border: #fe8019;
+  --color-blockquote-bg: #2e2a25;
+  --color-table-stripe: #2e2a25;
+  --color-table-border: #3c3836;
+}
+
+/* Catppuccin Mocha */
+[data-theme="catppuccin"] {
+  --color-bg: #1e1e2e;
+  --color-surface: #181825;
+  --color-border: #313244;
+  --color-text: #cdd6f4;
+  --color-text-secondary: #6c7086;
+  --color-accent: #cba6f7;
+  --color-accent-hover: #b48bdb;
+  --color-editor-bg: #1e1e2e;
+  --color-editor-text: #cdd6f4;
+  --color-code-bg: #313244;
+  --color-code-border: #45475a;
+  --color-blockquote-border: #cba6f7;
+  --color-blockquote-bg: #232336;
+  --color-table-stripe: #232336;
+  --color-table-border: #313244;
+}
+
+/* Rose Pine */
+[data-theme="rose-pine"] {
+  --color-bg: #191724;
+  --color-surface: #1f1d2e;
+  --color-border: #26233a;
+  --color-text: #e0def4;
+  --color-text-secondary: #6e6a86;
+  --color-accent: #ebbcba;
+  --color-accent-hover: #d4a3a1;
+  --color-editor-bg: #191724;
+  --color-editor-text: #e0def4;
+  --color-code-bg: #26233a;
+  --color-code-border: #393552;
+  --color-blockquote-border: #ebbcba;
+  --color-blockquote-bg: #1e1b2e;
+  --color-table-stripe: #1e1b2e;
+  --color-table-border: #26233a;
+}
