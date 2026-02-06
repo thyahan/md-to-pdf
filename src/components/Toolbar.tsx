@@ -1,3 +1,4 @@
+import { version } from "../../package.json";
 import { exportPdf } from "../utils/exportPdf";
 import type { Theme } from "../types/theme";
 import "./Toolbar.css";
@@ -23,7 +24,7 @@ const themeOptions: { value: Theme; label: string }[] = [
 export function Toolbar({ theme, onThemeChange }: ToolbarProps) {
   return (
     <header className="toolbar">
-      <h1 className="toolbar__title">MD → PDF</h1>
+      <h1 className="toolbar__title">MD → PDF <span className="toolbar__version">v{version}</span></h1>
       <div className="toolbar__actions">
         <select
           className="toolbar__theme-select"
