@@ -22,7 +22,7 @@ Package manager is **pnpm**.
 ```
 App (holds markdown state + theme state)
 ├── Toolbar (theme selector dropdown, export PDF button)
-├── EditorLayout (flex two-column container)
+├── EditorLayout (responsive two-pane container, manages mobile view toggle)
 │   ├── MarkdownEditor (CodeMirror via @uiw/react-codemirror)
 │   └── MarkdownPreview (react-markdown with remark-gfm + rehype-highlight)
 │       └── MermaidBlock (async mermaid diagram rendering via useEffect)
@@ -33,11 +33,11 @@ App (holds markdown state + theme state)
 1. User types in CodeMirror editor → `onChange` updates `markdown` state in App
 2. `MarkdownPreview` re-renders with updated content using react-markdown plugins
 3. Code blocks with `mermaid` language are delegated to `MermaidBlock` for SVG rendering
-4. PDF export calls `window.print()`, relying on `print.css` media queries to hide the editor and show only the preview at A4 size
+4. PDF export temporarily forces GitHub theme (light background) and swaps to a light highlight.js stylesheet, then calls `window.print()`. Print CSS media queries hide the editor and show only the preview at A4 size. Original theme is restored after the print dialog closes.
 
 ### Theming System
 
-Themes are applied via `data-theme` attribute on the document root. CSS custom properties in `src/styles/variables.css` define colors, spacing, typography, and border radii per theme. Available themes: default (GitHub light), Dracula, Solarized Light, Nord. Theme types and config are in `src/types/theme.ts`.
+Themes are applied via `data-theme` attribute on the document root. CSS custom properties in `src/styles/variables.css` define colors, spacing, typography, and border radii per theme. 10 themes available: Nord (default), GitHub, Dracula, Solarized Light, Tokyo Night, Monokai, One Dark, Gruvbox Dark, Catppuccin Mocha, Rose Pine. Each theme specifies an editor variant (light/dark) and a highlight.js code style (light/dark) in `src/types/theme.ts`. `MarkdownPreview` dynamically injects the appropriate highlight.js stylesheet based on the active theme's `codeStyle`.
 
 ### Key Conventions
 
@@ -46,3 +46,5 @@ Themes are applied via `data-theme` attribute on the document root. CSS custom p
 - Fonts (Inter, JetBrains Mono) are loaded from Google Fonts in `index.html`
 - ESLint uses flat config format (`eslint.config.js`)
 - TypeScript strict mode is enabled with no unused locals/parameters
+- Mobile-responsive layout with edit/preview toggle at `< 768px` breakpoint
+- Utility functions live in `src/utils/` (PDF export, default markdown content)

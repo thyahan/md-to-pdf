@@ -8,7 +8,8 @@ A browser-based Markdown editor with live preview and PDF export. Write Markdown
 - **GitHub Flavored Markdown** — Tables, task lists, strikethrough, and more
 - **Syntax Highlighting** — Code blocks with language-aware highlighting
 - **Mermaid Diagrams** — Render diagrams directly from fenced code blocks
-- **Themes** — GitHub (light), Dracula, Solarized Light, and Nord
+- **Themes** — 10 built-in themes: Nord (default), GitHub, Dracula, Solarized Light, Tokyo Night, Monokai, One Dark, Gruvbox Dark, Catppuccin Mocha, Rose Pine
+- **Mobile Responsive** — Toggle between editor and preview on smaller screens
 - **PDF Export** — Print-optimized output at A4 size
 
 ## Getting Started
