@@ -4,6 +4,16 @@
     size: A4;
   }
 
+  /* Allow content to flow naturally for print */
+  html, body, #root {
+    height: auto !important;
+  }
+
+  .app {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
   /* Hide UI chrome */
   .toolbar,
   .editor-layout__editor,
@@ -17,6 +27,7 @@
   }
 
   .editor-layout__preview {
+    display: block !important;
     width: 100% !important;
     max-width: 100% !important;
     border: none !important;
