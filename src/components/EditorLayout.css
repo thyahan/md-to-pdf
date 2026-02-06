@@ -16,3 +16,52 @@
   overflow-y: auto;
   background-color: var(--color-bg);
 }
+
+/* Hidden on desktop */
+.editor-layout__mobile-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .editor-layout {
+    flex-direction: column;
+  }
+
+  .editor-layout__mobile-toggle {
+    display: flex;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .editor-layout__toggle-btn {
+    flex: 1;
+    padding: var(--spacing-sm) 0;
+    font-size: 0.875rem;
+    font-weight: 500;
+    font-family: var(--font-sans);
+    color: var(--color-text-secondary);
+    background: var(--color-surface);
+    border: none;
+    cursor: pointer;
+    transition: color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .editor-layout__toggle-btn--active {
+    color: var(--color-accent);
+    box-shadow: inset 0 -2px 0 var(--color-accent);
+  }
+
+  .editor-layout__editor {
+    flex: 1;
+    min-height: 0;
+    border-right: none;
+  }
+
+  .editor-layout__preview {
+    flex: 1;
+    min-height: 0;
+  }
+
+  .editor-layout__hidden-mobile {
+    display: none;
+  }
+}

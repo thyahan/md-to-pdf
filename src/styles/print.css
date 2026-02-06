@@ -6,7 +6,8 @@
 
   /* Hide UI chrome */
   .toolbar,
-  .editor-layout__editor {
+  .editor-layout__editor,
+  .editor-layout__mobile-toggle {
     display: none !important;
   }
 
