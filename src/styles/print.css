@@ -1,0 +1,54 @@
+@media print {
+  @page {
+    margin: 2cm;
+    size: A4;
+  }
+
+  /* Hide UI chrome */
+  .toolbar,
+  .editor-layout__editor {
+    display: none !important;
+  }
+
+  /* Expand preview to full width */
+  .editor-layout {
+    display: block !important;
+  }
+
+  .editor-layout__preview {
+    width: 100% !important;
+    max-width: 100% !important;
+    border: none !important;
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  .markdown-preview {
+    max-width: 100% !important;
+    padding: 0 !important;
+    font-size: 11pt !important;
+  }
+
+  /* Preserve colors */
+  * {
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+
+  /* Page break control */
+  h1, h2, h3, h4, h5, h6 {
+    break-after: avoid;
+  }
+
+  pre, code, blockquote, table, figure, img {
+    break-inside: avoid;
+  }
+
+  /* Show link URLs */
+  .markdown-preview a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    color: #586069;
+    font-style: italic;
+  }
+}

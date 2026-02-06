@@ -1,0 +1,14 @@
+.markdown-editor {
+  height: 100%;
+  overflow: hidden;
+}
+
+.markdown-editor .cm-editor {
+  height: 100%;
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+
+.markdown-editor .cm-scroller {
+  overflow: auto;
+}
